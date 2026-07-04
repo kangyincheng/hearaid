@@ -1,0 +1,40 @@
+<resources>
+    <string name="app_name">HEARAID 助听器</string>
+    <string name="app_short_name">助听器</string>
+
+    <!-- 主界面 -->
+    <string name="title_main">HEARAID 听觉助手</string>
+    <string name="btn_start">开启助听</string>
+    <string name="btn_stop">关闭助听</string>
+    <string name="btn_hearing_test">听力测试</string>
+    <string name="btn_settings">设置</string>
+    <string name="btn_bluetooth">连接耳机</string>
+
+    <!-- 状态 -->
+    <string name="status_idle">未运行</string>
+    <string name="status_running">助听运行中</string>
+    <string name="status_bt_disconnected">蓝牙未连接</string>
+    <string name="status_bt_connected">蓝牙已连接：%1$s</string>
+
+    <!-- 蓝牙 -->
+    <string name="bt_no_device">未配对设备</string>
+    <string name="bt_select_device">选择蓝牙耳机</string>
+
+    <!-- 设置 -->
+    <string name="setting_volume">音量放大</string>
+    <string name="setting_noise">降噪强度</string>
+    <string name="setting_eq">频率均衡</string>
+    <string name="setting_compression">动态压缩</string>
+
+    <!-- 通知 -->
+    <string name="notif_channel_id">hearaid_service</string>
+    <string name="notif_channel_name">助听服务</string>
+    <string name="notif_title">HEARAID 正在运行</string>
+    <string name="notif_text">点击返回应用</string>
+
+    <!-- 权限 -->
+    <string name="perm_audio_rationale">需要录音权限来采集周围声音并放大给您听。</string>
+    <string name="perm_bt_rationale">需要蓝牙权限来连接您的蓝牙耳机。</string>
+    <string name="perm_granted">已授权</string>
+    <string name="perm_denied">权限被拒绝</string>
+</resources>
