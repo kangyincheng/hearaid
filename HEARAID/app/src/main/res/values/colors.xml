@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 主色调：温暖蓝，清晰易读 -->
+    <color name="primary">#1565C0</color>
+    <color name="primary_dark">#0D47A1</color>
+    <color name="accent">#FF8F00</color>
+
+    <!-- 背景 -->
+    <color name="background">#F5F5F5</color>
+    <color name="surface">#FFFFFF</color>
+
+    <!-- 文字 -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#616161</color>
+
+    <!-- 状态 -->
+    <color name="status_on">#2E7D32</color>
+    <color name="status_off">#C62828</color>
+</resources>
